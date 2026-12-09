@@ -12,9 +12,10 @@ take part in a room, and how you're doing. Artwork by **TheCryptoDonkey**.
   <img src="icons/neurodivergent.svg" width="54" height="54" alt="Neurodivergent">
 </p>
 
-[Download the pack](https://github.com/TheCryptoDonkey/room-signals/archive/refs/heads/main.zip)
-and open `index.html` in a browser. The gallery works offline and includes
-light and dark size comparisons and an interactive roster preview.
+[Download the latest release](https://github.com/TheCryptoDonkey/room-signals/releases/latest/download/room-signals.zip)
+or get the [current source ZIP](https://github.com/TheCryptoDonkey/room-signals/archive/refs/heads/main.zip).
+Extract the pack and open `index.html` in a browser. The gallery works offline
+and includes light and dark size comparisons and an interactive roster preview.
 
 ## Use the icons
 
