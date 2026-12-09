@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TheCryptoDonkey">
+  <meta name="description" content="Open-source SVG icons for room status, communication preferences and self-expression.">
+  <title>Room Signals</title>
+  <link rel="icon" href="icons/available.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="gallery.css">
+  <script src="preview.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Gallery sections">
+      <a href="#status">Room status</a>
+      <a href="#expression">Expression</a>
+      <a href="#identity">Identity</a>
+      <a class="source" href="https://github.com/TheCryptoDonkey/room-signals">Source on GitHub</a>
+    </nav>
+    <h1>Room Signals</h1>
+    <p>Say whether you're free to talk, what helps you take part, and how you're doing.</p>
+    <p class="credit">39 editable SVGs by TheCryptoDonkey · <a href="LICENSE">MIT licence</a></p>
+  </header>
+  <main>
+    <section class="roster" aria-labelledby="roster-title">
+      <h2 id="roster-title">Roster preview</h2>
+      <form aria-label="Preview a room status">
+        <label for="status-select">Room status
+          <select id="status-select">
+            <option value="icons/available.svg" selected>Available</option>
+            <option value="icons/busy.svg">Busy</option>
+            <option value="icons/away.svg">Away</option>
+            <option value="icons/back-soon.svg">Back soon</option>
+            <option value="icons/do-not-disturb.svg">Do not disturb</option>
+            <option value="icons/focusing.svg">Focusing</option>
+            <option value="icons/listening.svg">Listening</option>
+          </select>
+        </label>
+        <label for="signal-select">Optional signal
+          <select id="signal-select">
+            <option value="">None</option>
+            <option value="icons/low-stimulation.svg">Low stimulation</option>
+            <option value="icons/give-me-a-moment.svg">Give me a moment</option>
+            <option value="icons/written-recap.svg">Written recap</option>
+            <option value="icons/text-works-better.svg" selected>Text works better</option>
+            <option value="icons/captions-please.svg">Captions please</option>
+            <option value="icons/direct-is-helpful.svg">Direct is helpful</option>
+            <option value="icons/one-thing-at-a-time.svg">One thing at a time</option>
+            <option value="icons/clear-plan.svg">I need a clear plan</option>
+            <option value="icons/camera-off.svg">Listening, camera off</option>
+            <option value="icons/here-to-listen.svg">I’m here, just listening</option>
+            <option value="icons/taking-a-break.svg">I’m taking a break</option>
+            <option value="icons/body-doubling.svg">Work alongside me</option>
+            <option value="icons/deep-focus.svg">Deep focus</option>
+            <option value="icons/happy-stimming.svg">Happy stimming</option>
+            <option value="icons/special-interest.svg">Ask me about my interest</option>
+            <option value="icons/i-need-to-move.svg">I need to move</option>
+            <option value="icons/excited.svg">Good kind of excited</option>
+            <option value="icons/too-much-input.svg">Too much input</option>
+            <option value="icons/low-energy.svg">My battery is low</option>
+            <option value="icons/brain-fog.svg">Brain fog</option>
+            <option value="icons/check-in-with-me.svg">Please check in</option>
+            <option value="icons/it-clicked.svg">It clicked</option>
+            <option value="icons/small-win.svg">Small win</option>
+            <option value="icons/out-of-words.svg">Words are hard right now</option>
+            <option value="icons/change-of-plan.svg">Change of plan threw me</option>
+            <option value="icons/ideas-are-flowing.svg">My ideas are flowing</option>
+            <option value="icons/up-for-a-chat.svg">I’m up for a chat</option>
+          </select>
+        </label>
+      </form>
+      <div class="roster-comparison">
+        <div class="roster-row">
+          <span class="avatar" aria-hidden="true">Y</span>
+          <div class="roster-person">
+            <strong>You</strong>
+            <div class="tags" aria-live="polite" aria-atomic="true">
+              <span class="tag current-status"><img src="icons/available.svg" width="16" height="16" alt=""><span>Available</span></span>
+              <span class="tag current-signal"><img src="icons/text-works-better.svg" width="16" height="16" alt=""><span>Text works better</span></span>
+            </div>
+          </div>
+        </div>
+        <div class="roster-row dark" aria-hidden="true">
+          <span class="avatar">Y</span>
+          <div class="roster-person">
+            <strong>You</strong>
+            <div class="tags">
+              <span class="tag current-status"><img src="icons/available.svg" width="16" height="16" alt=""><span>Available</span></span>
+              <span class="tag current-signal"><img src="icons/text-works-better.svg" width="16" height="16" alt=""><span>Text works better</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="status" aria-labelledby="status-title">
+      <h2 id="status-title">Room status</h2>
+      <p class="size-note">16, 24 and 48 px on light and dark backgrounds.</p>
+      <div class="icons">
+        <article>
+          <a href="icons/available.svg" target="_blank" rel="noopener">
+            <img src="icons/available.svg" width="128" height="128" alt="">
+            <h3>Available</h3>
+          </a>
+          <p class="description">Happy to talk.</p>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/available.svg" width="16" height="16" alt=""> <img src="icons/available.svg" width="24" height="24" alt=""> <img src="icons/available.svg" width="48" height="48" alt=""></div>
+            <div class="dark"><img src="icons/available.svg" width="16" height="16" alt=""> <img src="icons/available.svg" width="24" height="24" alt=""> <img src="icons/available.svg" width="48" height="48" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/busy.svg" target="_blank" rel="noopener">
+            <img src="icons/busy.svg" width="128" height="128" alt="">
+            <h3>Busy</h3>
+          </a>
+          <p class="description">Messages are welcome. Expect a slower reply.</p>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/busy.svg" width="16" height="16" alt=""> <img src="icons/busy.svg" width="24" height="24" alt=""> <img src="icons/busy.svg" width="48" height="48" alt=""></div>
+            <div class="dark"><img src="icons/busy.svg" width="16" height="16" alt=""> <img src="icons/busy.svg" width="24" height="24" alt=""> <img src="icons/busy.svg" width="48" height="48" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/away.svg" target="_blank" rel="noopener">
+            <img src="icons/away.svg" width="128" height="128" alt="">
+            <h3>Away</h3>
+          </a>
+          <p class="description">Stepped away from the room.</p>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/away.svg" width="16" height="16" alt=""> <img src="icons/away.svg" width="24" height="24" alt=""> <img src="icons/away.svg" width="48" height="48" alt=""></div>
+            <div class="dark"><img src="icons/away.svg" width="16" height="16" alt=""> <img src="icons/away.svg" width="24" height="24" alt=""> <img src="icons/away.svg" width="48" height="48" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/back-soon.svg" target="_blank" rel="noopener">
+            <img src="icons/back-soon.svg" width="128" height="128" alt="">
+            <h3>Back soon</h3>
+          </a>
+          <p class="description">Taking a short break.</p>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/back-soon.svg" width="16" height="16" alt=""> <img src="icons/back-soon.svg" width="24" height="24" alt=""> <img src="icons/back-soon.svg" width="48" height="48" alt=""></div>
+            <div class="dark"><img src="icons/back-soon.svg" width="16" height="16" alt=""> <img src="icons/back-soon.svg" width="24" height="24" alt=""> <img src="icons/back-soon.svg" width="48" height="48" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/do-not-disturb.svg" target="_blank" rel="noopener">
+            <img src="icons/do-not-disturb.svg" width="128" height="128" alt="">
+            <h3>Do not disturb</h3>
+          </a>
+          <p class="description">Please wait to reach out.</p>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/do-not-disturb.svg" width="16" height="16" alt=""> <img src="icons/do-not-disturb.svg" width="24" height="24" alt=""> <img src="icons/do-not-disturb.svg" width="48" height="48" alt=""></div>
+            <div class="dark"><img src="icons/do-not-disturb.svg" width="16" height="16" alt=""> <img src="icons/do-not-disturb.svg" width="24" height="24" alt=""> <img src="icons/do-not-disturb.svg" width="48" height="48" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/focusing.svg" target="_blank" rel="noopener">
+            <img src="icons/focusing.svg" width="128" height="128" alt="">
+            <h3>Focusing</h3>
+          </a>
+          <p class="description">Heads down for a while.</p>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/focusing.svg" width="16" height="16" alt=""> <img src="icons/focusing.svg" width="24" height="24" alt=""> <img src="icons/focusing.svg" width="48" height="48" alt=""></div>
+            <div class="dark"><img src="icons/focusing.svg" width="16" height="16" alt=""> <img src="icons/focusing.svg" width="24" height="24" alt=""> <img src="icons/focusing.svg" width="48" height="48" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/listening.svg" target="_blank" rel="noopener">
+            <img src="icons/listening.svg" width="128" height="128" alt="">
+            <h3>Listening</h3>
+          </a>
+          <p class="description">Here and listening. I may stay quiet.</p>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/listening.svg" width="16" height="16" alt=""> <img src="icons/listening.svg" width="24" height="24" alt=""> <img src="icons/listening.svg" width="48" height="48" alt=""></div>
+            <div class="dark"><img src="icons/listening.svg" width="16" height="16" alt=""> <img src="icons/listening.svg" width="24" height="24" alt=""> <img src="icons/listening.svg" width="48" height="48" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/in-a-call.svg" target="_blank" rel="noopener">
+            <img src="icons/in-a-call.svg" width="128" height="128" alt="">
+            <h3>In a call</h3>
+          </a>
+          <p class="description">Already on a call.</p>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/in-a-call.svg" width="16" height="16" alt=""> <img src="icons/in-a-call.svg" width="24" height="24" alt=""> <img src="icons/in-a-call.svg" width="48" height="48" alt=""></div>
+            <div class="dark"><img src="icons/in-a-call.svg" width="16" height="16" alt=""> <img src="icons/in-a-call.svg" width="24" height="24" alt=""> <img src="icons/in-a-call.svg" width="48" height="48" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/offline.svg" target="_blank" rel="noopener">
+            <img src="icons/offline.svg" width="128" height="128" alt="">
+            <h3>Offline</h3>
+          </a>
+          <p class="description">Shown when someone is disconnected.</p>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/offline.svg" width="16" height="16" alt=""> <img src="icons/offline.svg" width="24" height="24" alt=""> <img src="icons/offline.svg" width="48" height="48" alt=""></div>
+            <div class="dark"><img src="icons/offline.svg" width="16" height="16" alt=""> <img src="icons/offline.svg" width="24" height="24" alt=""> <img src="icons/offline.svg" width="48" height="48" alt=""></div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="expression" aria-labelledby="expression-title">
+      <h2 id="expression-title">Expression</h2>
+      <p class="size-note">24, 32 and 64 px on light and dark backgrounds.</p>
+      <div class="icons">
+        <article>
+          <a href="icons/low-stimulation.svg" target="_blank" rel="noopener">
+            <img src="icons/low-stimulation.svg" width="128" height="128" alt="">
+            <h3>Low stimulation</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/low-stimulation.svg" width="24" height="24" alt=""> <img src="icons/low-stimulation.svg" width="32" height="32" alt=""> <img src="icons/low-stimulation.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/low-stimulation.svg" width="24" height="24" alt=""> <img src="icons/low-stimulation.svg" width="32" height="32" alt=""> <img src="icons/low-stimulation.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/give-me-a-moment.svg" target="_blank" rel="noopener">
+            <img src="icons/give-me-a-moment.svg" width="128" height="128" alt="">
+            <h3>Give me a moment</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/give-me-a-moment.svg" width="24" height="24" alt=""> <img src="icons/give-me-a-moment.svg" width="32" height="32" alt=""> <img src="icons/give-me-a-moment.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/give-me-a-moment.svg" width="24" height="24" alt=""> <img src="icons/give-me-a-moment.svg" width="32" height="32" alt=""> <img src="icons/give-me-a-moment.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/written-recap.svg" target="_blank" rel="noopener">
+            <img src="icons/written-recap.svg" width="128" height="128" alt="">
+            <h3>Written recap</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/written-recap.svg" width="24" height="24" alt=""> <img src="icons/written-recap.svg" width="32" height="32" alt=""> <img src="icons/written-recap.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/written-recap.svg" width="24" height="24" alt=""> <img src="icons/written-recap.svg" width="32" height="32" alt=""> <img src="icons/written-recap.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/text-works-better.svg" target="_blank" rel="noopener">
+            <img src="icons/text-works-better.svg" width="128" height="128" alt="">
+            <h3>Text works better</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/text-works-better.svg" width="24" height="24" alt=""> <img src="icons/text-works-better.svg" width="32" height="32" alt=""> <img src="icons/text-works-better.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/text-works-better.svg" width="24" height="24" alt=""> <img src="icons/text-works-better.svg" width="32" height="32" alt=""> <img src="icons/text-works-better.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/captions-please.svg" target="_blank" rel="noopener">
+            <img src="icons/captions-please.svg" width="128" height="128" alt="">
+            <h3>Captions please</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/captions-please.svg" width="24" height="24" alt=""> <img src="icons/captions-please.svg" width="32" height="32" alt=""> <img src="icons/captions-please.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/captions-please.svg" width="24" height="24" alt=""> <img src="icons/captions-please.svg" width="32" height="32" alt=""> <img src="icons/captions-please.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/direct-is-helpful.svg" target="_blank" rel="noopener">
+            <img src="icons/direct-is-helpful.svg" width="128" height="128" alt="">
+            <h3>Direct is helpful</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/direct-is-helpful.svg" width="24" height="24" alt=""> <img src="icons/direct-is-helpful.svg" width="32" height="32" alt=""> <img src="icons/direct-is-helpful.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/direct-is-helpful.svg" width="24" height="24" alt=""> <img src="icons/direct-is-helpful.svg" width="32" height="32" alt=""> <img src="icons/direct-is-helpful.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/one-thing-at-a-time.svg" target="_blank" rel="noopener">
+            <img src="icons/one-thing-at-a-time.svg" width="128" height="128" alt="">
+            <h3>One thing at a time</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/one-thing-at-a-time.svg" width="24" height="24" alt=""> <img src="icons/one-thing-at-a-time.svg" width="32" height="32" alt=""> <img src="icons/one-thing-at-a-time.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/one-thing-at-a-time.svg" width="24" height="24" alt=""> <img src="icons/one-thing-at-a-time.svg" width="32" height="32" alt=""> <img src="icons/one-thing-at-a-time.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/clear-plan.svg" target="_blank" rel="noopener">
+            <img src="icons/clear-plan.svg" width="128" height="128" alt="">
+            <h3>I need a clear plan</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/clear-plan.svg" width="24" height="24" alt=""> <img src="icons/clear-plan.svg" width="32" height="32" alt=""> <img src="icons/clear-plan.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/clear-plan.svg" width="24" height="24" alt=""> <img src="icons/clear-plan.svg" width="32" height="32" alt=""> <img src="icons/clear-plan.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/camera-off.svg" target="_blank" rel="noopener">
+            <img src="icons/camera-off.svg" width="128" height="128" alt="">
+            <h3>Listening, camera off</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/camera-off.svg" width="24" height="24" alt=""> <img src="icons/camera-off.svg" width="32" height="32" alt=""> <img src="icons/camera-off.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/camera-off.svg" width="24" height="24" alt=""> <img src="icons/camera-off.svg" width="32" height="32" alt=""> <img src="icons/camera-off.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/here-to-listen.svg" target="_blank" rel="noopener">
+            <img src="icons/here-to-listen.svg" width="128" height="128" alt="">
+            <h3>I’m here, just listening</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/here-to-listen.svg" width="24" height="24" alt=""> <img src="icons/here-to-listen.svg" width="32" height="32" alt=""> <img src="icons/here-to-listen.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/here-to-listen.svg" width="24" height="24" alt=""> <img src="icons/here-to-listen.svg" width="32" height="32" alt=""> <img src="icons/here-to-listen.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/taking-a-break.svg" target="_blank" rel="noopener">
+            <img src="icons/taking-a-break.svg" width="128" height="128" alt="">
+            <h3>I’m taking a break</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/taking-a-break.svg" width="24" height="24" alt=""> <img src="icons/taking-a-break.svg" width="32" height="32" alt=""> <img src="icons/taking-a-break.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/taking-a-break.svg" width="24" height="24" alt=""> <img src="icons/taking-a-break.svg" width="32" height="32" alt=""> <img src="icons/taking-a-break.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/body-doubling.svg" target="_blank" rel="noopener">
+            <img src="icons/body-doubling.svg" width="128" height="128" alt="">
+            <h3>Work alongside me</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/body-doubling.svg" width="24" height="24" alt=""> <img src="icons/body-doubling.svg" width="32" height="32" alt=""> <img src="icons/body-doubling.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/body-doubling.svg" width="24" height="24" alt=""> <img src="icons/body-doubling.svg" width="32" height="32" alt=""> <img src="icons/body-doubling.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/deep-focus.svg" target="_blank" rel="noopener">
+            <img src="icons/deep-focus.svg" width="128" height="128" alt="">
+            <h3>Deep focus</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/deep-focus.svg" width="24" height="24" alt=""> <img src="icons/deep-focus.svg" width="32" height="32" alt=""> <img src="icons/deep-focus.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/deep-focus.svg" width="24" height="24" alt=""> <img src="icons/deep-focus.svg" width="32" height="32" alt=""> <img src="icons/deep-focus.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/happy-stimming.svg" target="_blank" rel="noopener">
+            <img src="icons/happy-stimming.svg" width="128" height="128" alt="">
+            <h3>Happy stimming</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/happy-stimming.svg" width="24" height="24" alt=""> <img src="icons/happy-stimming.svg" width="32" height="32" alt=""> <img src="icons/happy-stimming.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/happy-stimming.svg" width="24" height="24" alt=""> <img src="icons/happy-stimming.svg" width="32" height="32" alt=""> <img src="icons/happy-stimming.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/special-interest.svg" target="_blank" rel="noopener">
+            <img src="icons/special-interest.svg" width="128" height="128" alt="">
+            <h3>Ask me about my interest</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/special-interest.svg" width="24" height="24" alt=""> <img src="icons/special-interest.svg" width="32" height="32" alt=""> <img src="icons/special-interest.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/special-interest.svg" width="24" height="24" alt=""> <img src="icons/special-interest.svg" width="32" height="32" alt=""> <img src="icons/special-interest.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/i-need-to-move.svg" target="_blank" rel="noopener">
+            <img src="icons/i-need-to-move.svg" width="128" height="128" alt="">
+            <h3>I need to move</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/i-need-to-move.svg" width="24" height="24" alt=""> <img src="icons/i-need-to-move.svg" width="32" height="32" alt=""> <img src="icons/i-need-to-move.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/i-need-to-move.svg" width="24" height="24" alt=""> <img src="icons/i-need-to-move.svg" width="32" height="32" alt=""> <img src="icons/i-need-to-move.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/excited.svg" target="_blank" rel="noopener">
+            <img src="icons/excited.svg" width="128" height="128" alt="">
+            <h3>Good kind of excited</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/excited.svg" width="24" height="24" alt=""> <img src="icons/excited.svg" width="32" height="32" alt=""> <img src="icons/excited.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/excited.svg" width="24" height="24" alt=""> <img src="icons/excited.svg" width="32" height="32" alt=""> <img src="icons/excited.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/too-much-input.svg" target="_blank" rel="noopener">
+            <img src="icons/too-much-input.svg" width="128" height="128" alt="">
+            <h3>Too much input</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/too-much-input.svg" width="24" height="24" alt=""> <img src="icons/too-much-input.svg" width="32" height="32" alt=""> <img src="icons/too-much-input.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/too-much-input.svg" width="24" height="24" alt=""> <img src="icons/too-much-input.svg" width="32" height="32" alt=""> <img src="icons/too-much-input.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/low-energy.svg" target="_blank" rel="noopener">
+            <img src="icons/low-energy.svg" width="128" height="128" alt="">
+            <h3>My battery is low</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/low-energy.svg" width="24" height="24" alt=""> <img src="icons/low-energy.svg" width="32" height="32" alt=""> <img src="icons/low-energy.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/low-energy.svg" width="24" height="24" alt=""> <img src="icons/low-energy.svg" width="32" height="32" alt=""> <img src="icons/low-energy.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/brain-fog.svg" target="_blank" rel="noopener">
+            <img src="icons/brain-fog.svg" width="128" height="128" alt="">
+            <h3>Brain fog</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/brain-fog.svg" width="24" height="24" alt=""> <img src="icons/brain-fog.svg" width="32" height="32" alt=""> <img src="icons/brain-fog.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/brain-fog.svg" width="24" height="24" alt=""> <img src="icons/brain-fog.svg" width="32" height="32" alt=""> <img src="icons/brain-fog.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/check-in-with-me.svg" target="_blank" rel="noopener">
+            <img src="icons/check-in-with-me.svg" width="128" height="128" alt="">
+            <h3>Please check in</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/check-in-with-me.svg" width="24" height="24" alt=""> <img src="icons/check-in-with-me.svg" width="32" height="32" alt=""> <img src="icons/check-in-with-me.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/check-in-with-me.svg" width="24" height="24" alt=""> <img src="icons/check-in-with-me.svg" width="32" height="32" alt=""> <img src="icons/check-in-with-me.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/it-clicked.svg" target="_blank" rel="noopener">
+            <img src="icons/it-clicked.svg" width="128" height="128" alt="">
+            <h3>It clicked</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/it-clicked.svg" width="24" height="24" alt=""> <img src="icons/it-clicked.svg" width="32" height="32" alt=""> <img src="icons/it-clicked.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/it-clicked.svg" width="24" height="24" alt=""> <img src="icons/it-clicked.svg" width="32" height="32" alt=""> <img src="icons/it-clicked.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/small-win.svg" target="_blank" rel="noopener">
+            <img src="icons/small-win.svg" width="128" height="128" alt="">
+            <h3>Small win</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/small-win.svg" width="24" height="24" alt=""> <img src="icons/small-win.svg" width="32" height="32" alt=""> <img src="icons/small-win.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/small-win.svg" width="24" height="24" alt=""> <img src="icons/small-win.svg" width="32" height="32" alt=""> <img src="icons/small-win.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/out-of-words.svg" target="_blank" rel="noopener">
+            <img src="icons/out-of-words.svg" width="128" height="128" alt="">
+            <h3>Words are hard right now</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/out-of-words.svg" width="24" height="24" alt=""> <img src="icons/out-of-words.svg" width="32" height="32" alt=""> <img src="icons/out-of-words.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/out-of-words.svg" width="24" height="24" alt=""> <img src="icons/out-of-words.svg" width="32" height="32" alt=""> <img src="icons/out-of-words.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/change-of-plan.svg" target="_blank" rel="noopener">
+            <img src="icons/change-of-plan.svg" width="128" height="128" alt="">
+            <h3>Change of plan threw me</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/change-of-plan.svg" width="24" height="24" alt=""> <img src="icons/change-of-plan.svg" width="32" height="32" alt=""> <img src="icons/change-of-plan.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/change-of-plan.svg" width="24" height="24" alt=""> <img src="icons/change-of-plan.svg" width="32" height="32" alt=""> <img src="icons/change-of-plan.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/ideas-are-flowing.svg" target="_blank" rel="noopener">
+            <img src="icons/ideas-are-flowing.svg" width="128" height="128" alt="">
+            <h3>My ideas are flowing</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/ideas-are-flowing.svg" width="24" height="24" alt=""> <img src="icons/ideas-are-flowing.svg" width="32" height="32" alt=""> <img src="icons/ideas-are-flowing.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/ideas-are-flowing.svg" width="24" height="24" alt=""> <img src="icons/ideas-are-flowing.svg" width="32" height="32" alt=""> <img src="icons/ideas-are-flowing.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/up-for-a-chat.svg" target="_blank" rel="noopener">
+            <img src="icons/up-for-a-chat.svg" width="128" height="128" alt="">
+            <h3>I’m up for a chat</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/up-for-a-chat.svg" width="24" height="24" alt=""> <img src="icons/up-for-a-chat.svg" width="32" height="32" alt=""> <img src="icons/up-for-a-chat.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/up-for-a-chat.svg" width="24" height="24" alt=""> <img src="icons/up-for-a-chat.svg" width="32" height="32" alt=""> <img src="icons/up-for-a-chat.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="identity" aria-labelledby="identity-title">
+      <h2 id="identity-title">Identity</h2>
+      <p class="size-note">24, 32 and 64 px on light and dark backgrounds.</p>
+      <div class="icons">
+        <article>
+          <a href="icons/adhd.svg" target="_blank" rel="noopener">
+            <img src="icons/adhd.svg" width="128" height="128" alt="">
+            <h3>ADHD</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/adhd.svg" width="24" height="24" alt=""> <img src="icons/adhd.svg" width="32" height="32" alt=""> <img src="icons/adhd.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/adhd.svg" width="24" height="24" alt=""> <img src="icons/adhd.svg" width="32" height="32" alt=""> <img src="icons/adhd.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/autistic.svg" target="_blank" rel="noopener">
+            <img src="icons/autistic.svg" width="128" height="128" alt="">
+            <h3>Autistic</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/autistic.svg" width="24" height="24" alt=""> <img src="icons/autistic.svg" width="32" height="32" alt=""> <img src="icons/autistic.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/autistic.svg" width="24" height="24" alt=""> <img src="icons/autistic.svg" width="32" height="32" alt=""> <img src="icons/autistic.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+        <article>
+          <a href="icons/neurodivergent.svg" target="_blank" rel="noopener">
+            <img src="icons/neurodivergent.svg" width="128" height="128" alt="">
+            <h3>Neurodivergent</h3>
+          </a>
+          <div class="sizes" aria-hidden="true">
+            <div><img src="icons/neurodivergent.svg" width="24" height="24" alt=""> <img src="icons/neurodivergent.svg" width="32" height="32" alt=""> <img src="icons/neurodivergent.svg" width="64" height="64" alt=""></div>
+            <div class="dark"><img src="icons/neurodivergent.svg" width="24" height="24" alt=""> <img src="icons/neurodivergent.svg" width="32" height="32" alt=""> <img src="icons/neurodivergent.svg" width="64" height="64" alt=""></div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a href="https://github.com/TheCryptoDonkey/room-signals/issues">Suggest an icon</a>
+    <a href="https://github.com/sponsors/TheCryptoDonkey">Support the project</a>
+  </footer>
+</body>
+</html>

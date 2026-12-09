@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="TheCryptoDonkey">
+  <meta name="description" content="Open-source SVG icons for room status, communication preferences and self-expression.">
+  <title>Room Signals</title>
+  <link rel="icon" href="icons/available.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="gallery.css">
+  <script src="preview.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Gallery sections">
+      <a href="#status">Room status</a>
+      <a href="#expression">Expression</a>
+      <a href="#identity">Identity</a>
+      <a class="source" href="https://github.com/TheCryptoDonkey/room-signals">Source on GitHub</a>
+    </nav>
+    <h1>Room Signals</h1>
+    <p>Say whether you're free to talk, what helps you take part, and how you're doing.</p>
+    <p class="credit"><!--ICON_COUNT--> editable SVGs by TheCryptoDonkey · <a href="LICENSE">MIT licence</a></p>
+  </header>
+  <main>
+    <section class="roster" aria-labelledby="roster-title">
+      <h2 id="roster-title">Roster preview</h2>
+      <form aria-label="Preview a room status">
+        <label for="status-select">Room status
+          <select id="status-select">
+<!--STATUS_OPTIONS-->
+          </select>
+        </label>
+        <label for="signal-select">Optional signal
+          <select id="signal-select">
+            <option value="">None</option>
+<!--SIGNAL_OPTIONS-->
+          </select>
+        </label>
+      </form>
+      <div class="roster-comparison">
+        <div class="roster-row">
+          <span class="avatar" aria-hidden="true">Y</span>
+          <div class="roster-person">
+            <strong>You</strong>
+            <div class="tags" aria-live="polite" aria-atomic="true">
+              <span class="tag current-status"><img src="icons/available.svg" width="16" height="16" alt=""><span>Available</span></span>
+              <span class="tag current-signal"><img src="icons/text-works-better.svg" width="16" height="16" alt=""><span>Text works better</span></span>
+            </div>
+          </div>
+        </div>
+        <div class="roster-row dark" aria-hidden="true">
+          <span class="avatar">Y</span>
+          <div class="roster-person">
+            <strong>You</strong>
+            <div class="tags">
+              <span class="tag current-status"><img src="icons/available.svg" width="16" height="16" alt=""><span>Available</span></span>
+              <span class="tag current-signal"><img src="icons/text-works-better.svg" width="16" height="16" alt=""><span>Text works better</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+<!--ICON_SECTIONS-->
+  </main>
+  <footer>
+    <a href="https://github.com/TheCryptoDonkey/room-signals/issues">Suggest an icon</a>
+    <a href="https://github.com/sponsors/TheCryptoDonkey">Support the project</a>
+  </footer>
+</body>
+</html>

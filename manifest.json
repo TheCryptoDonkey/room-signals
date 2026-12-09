@@ -1,0 +1,260 @@
+{
+  "name": "Room Signals",
+  "author": "TheCryptoDonkey",
+  "license": "MIT",
+  "canvas": 192,
+  "icons": [
+    {
+      "id": "available",
+      "label": "Available",
+      "group": "status",
+      "file": "icons/available.svg",
+      "description": "Happy to talk.",
+      "selection": "manual"
+    },
+    {
+      "id": "busy",
+      "label": "Busy",
+      "group": "status",
+      "file": "icons/busy.svg",
+      "description": "Messages are welcome. Expect a slower reply.",
+      "selection": "manual"
+    },
+    {
+      "id": "away",
+      "label": "Away",
+      "group": "status",
+      "file": "icons/away.svg",
+      "description": "Stepped away from the room.",
+      "selection": "manual"
+    },
+    {
+      "id": "back-soon",
+      "label": "Back soon",
+      "group": "status",
+      "file": "icons/back-soon.svg",
+      "description": "Taking a short break.",
+      "selection": "manual"
+    },
+    {
+      "id": "do-not-disturb",
+      "label": "Do not disturb",
+      "group": "status",
+      "file": "icons/do-not-disturb.svg",
+      "description": "Please wait to reach out.",
+      "selection": "manual"
+    },
+    {
+      "id": "focusing",
+      "label": "Focusing",
+      "group": "status",
+      "file": "icons/focusing.svg",
+      "description": "Heads down for a while.",
+      "selection": "manual"
+    },
+    {
+      "id": "listening",
+      "label": "Listening",
+      "group": "status",
+      "file": "icons/listening.svg",
+      "description": "Here and listening. I may stay quiet.",
+      "selection": "manual"
+    },
+    {
+      "id": "in-a-call",
+      "label": "In a call",
+      "group": "status",
+      "file": "icons/in-a-call.svg",
+      "description": "Already on a call.",
+      "selection": "observed"
+    },
+    {
+      "id": "offline",
+      "label": "Offline",
+      "group": "status",
+      "file": "icons/offline.svg",
+      "description": "Shown when someone is disconnected.",
+      "selection": "observed"
+    },
+    {
+      "id": "low-stimulation",
+      "label": "Low stimulation",
+      "group": "expression",
+      "file": "icons/low-stimulation.svg"
+    },
+    {
+      "id": "give-me-a-moment",
+      "label": "Give me a moment",
+      "group": "expression",
+      "file": "icons/give-me-a-moment.svg"
+    },
+    {
+      "id": "written-recap",
+      "label": "Written recap",
+      "group": "expression",
+      "file": "icons/written-recap.svg"
+    },
+    {
+      "id": "adhd",
+      "label": "ADHD",
+      "group": "identity",
+      "file": "icons/adhd.svg"
+    },
+    {
+      "id": "autistic",
+      "label": "Autistic",
+      "group": "identity",
+      "file": "icons/autistic.svg"
+    },
+    {
+      "id": "neurodivergent",
+      "label": "Neurodivergent",
+      "group": "identity",
+      "file": "icons/neurodivergent.svg"
+    },
+    {
+      "id": "text-works-better",
+      "label": "Text works better",
+      "group": "expression",
+      "file": "icons/text-works-better.svg"
+    },
+    {
+      "id": "captions-please",
+      "label": "Captions please",
+      "group": "expression",
+      "file": "icons/captions-please.svg"
+    },
+    {
+      "id": "direct-is-helpful",
+      "label": "Direct is helpful",
+      "group": "expression",
+      "file": "icons/direct-is-helpful.svg"
+    },
+    {
+      "id": "one-thing-at-a-time",
+      "label": "One thing at a time",
+      "group": "expression",
+      "file": "icons/one-thing-at-a-time.svg"
+    },
+    {
+      "id": "clear-plan",
+      "label": "I need a clear plan",
+      "group": "expression",
+      "file": "icons/clear-plan.svg"
+    },
+    {
+      "id": "camera-off",
+      "label": "Listening, camera off",
+      "group": "expression",
+      "file": "icons/camera-off.svg"
+    },
+    {
+      "id": "here-to-listen",
+      "label": "I’m here, just listening",
+      "group": "expression",
+      "file": "icons/here-to-listen.svg"
+    },
+    {
+      "id": "taking-a-break",
+      "label": "I’m taking a break",
+      "group": "expression",
+      "file": "icons/taking-a-break.svg"
+    },
+    {
+      "id": "body-doubling",
+      "label": "Work alongside me",
+      "group": "expression",
+      "file": "icons/body-doubling.svg"
+    },
+    {
+      "id": "deep-focus",
+      "label": "Deep focus",
+      "group": "expression",
+      "file": "icons/deep-focus.svg"
+    },
+    {
+      "id": "happy-stimming",
+      "label": "Happy stimming",
+      "group": "expression",
+      "file": "icons/happy-stimming.svg"
+    },
+    {
+      "id": "special-interest",
+      "label": "Ask me about my interest",
+      "group": "expression",
+      "file": "icons/special-interest.svg"
+    },
+    {
+      "id": "i-need-to-move",
+      "label": "I need to move",
+      "group": "expression",
+      "file": "icons/i-need-to-move.svg"
+    },
+    {
+      "id": "excited",
+      "label": "Good kind of excited",
+      "group": "expression",
+      "file": "icons/excited.svg"
+    },
+    {
+      "id": "too-much-input",
+      "label": "Too much input",
+      "group": "expression",
+      "file": "icons/too-much-input.svg"
+    },
+    {
+      "id": "low-energy",
+      "label": "My battery is low",
+      "group": "expression",
+      "file": "icons/low-energy.svg"
+    },
+    {
+      "id": "brain-fog",
+      "label": "Brain fog",
+      "group": "expression",
+      "file": "icons/brain-fog.svg"
+    },
+    {
+      "id": "check-in-with-me",
+      "label": "Please check in",
+      "group": "expression",
+      "file": "icons/check-in-with-me.svg"
+    },
+    {
+      "id": "it-clicked",
+      "label": "It clicked",
+      "group": "expression",
+      "file": "icons/it-clicked.svg"
+    },
+    {
+      "id": "small-win",
+      "label": "Small win",
+      "group": "expression",
+      "file": "icons/small-win.svg"
+    },
+    {
+      "id": "out-of-words",
+      "label": "Words are hard right now",
+      "group": "expression",
+      "file": "icons/out-of-words.svg"
+    },
+    {
+      "id": "change-of-plan",
+      "label": "Change of plan threw me",
+      "group": "expression",
+      "file": "icons/change-of-plan.svg"
+    },
+    {
+      "id": "ideas-are-flowing",
+      "label": "My ideas are flowing",
+      "group": "expression",
+      "file": "icons/ideas-are-flowing.svg"
+    },
+    {
+      "id": "up-for-a-chat",
+      "label": "I’m up for a chat",
+      "group": "expression",
+      "file": "icons/up-for-a-chat.svg"
+    }
+  ]
+}
